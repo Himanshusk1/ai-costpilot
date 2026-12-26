@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata: Metadata = {
   title: "Features",
-  description: "Explore Aivanta's AI Discovery, deterministic cost optimizer, CSV usage monitoring, budget alerts, and agency workspaces.",
+  description: "Explore AI CostPilot's AI Discovery, deterministic cost optimizer, CSV usage monitoring, budget alerts, and agency workspaces.",
 };
 
 const FEATURES = [

@@ -8,7 +8,7 @@ async function sendHtmlEmail(params: {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) return { sent: false, reason: "RESEND_API_KEY not configured" };
 
-  const from = process.env.RESEND_FROM_EMAIL || "Meterline <notifications@meterline.example>";
+  const from = process.env.RESEND_FROM_EMAIL || "AI CostPilot <notifications@aicostpilot.example>";
   const resend = new Resend(apiKey);
   try {
     await resend.emails.send({
@@ -27,10 +27,10 @@ async function sendHtmlEmail(params: {
 export async function sendWelcomeEmail(to: string, name: string) {
   return sendHtmlEmail({
     to,
-    subject: "Welcome to Meterline — LLM Cost Optimizer",
+    subject: "Welcome to AI CostPilot — AI API Cost Optimization Platform",
     html: `<div style="font-family:sans-serif;max-width:560px;margin:0 auto;color:#141413;">
       <h2>Welcome, ${escapeHtml(name)}</h2>
-      <p>Your Meterline account is ready. You can save optimization reports, import usage CSVs, and track monthly AI spend across workspaces.</p>
+      <p>Your AI CostPilot account is ready. You can save optimization reports, import usage CSVs, and track monthly AI spend across workspaces.</p>
     </div>`,
   });
 }
@@ -38,7 +38,7 @@ export async function sendWelcomeEmail(to: string, name: string) {
 export async function sendPasswordResetEmail(to: string, resetUrl: string) {
   return sendHtmlEmail({
     to,
-    subject: "Reset your Meterline password",
+    subject: "Reset your AI CostPilot password",
     html: `<div style="font-family:sans-serif;max-width:560px;margin:0 auto;color:#141413;">
       <h2>Password reset requested</h2>
       <p>Click below to set a new password (expires in 1 hour):</p>
@@ -69,7 +69,7 @@ export async function sendBudgetAlertEmail(params: {
 export async function sendSubscriptionConfirmationEmail(to: string, planName: string) {
   return sendHtmlEmail({
     to,
-    subject: `Meterline ${planName} subscription confirmed`,
+    subject: `AI CostPilot ${planName} subscription confirmed`,
     html: `<div style="font-family:sans-serif;max-width:560px;margin:0 auto;color:#141413;">
       <h2>You're now on ${escapeHtml(planName)}</h2>
       <p>Thank you for upgrading. Your new plan entitlements are active immediately.</p>
@@ -80,7 +80,7 @@ export async function sendSubscriptionConfirmationEmail(to: string, planName: st
 export async function sendPaymentFailureEmail(to: string, planName: string) {
   return sendHtmlEmail({
     to,
-    subject: `Action needed: Meterline ${planName} payment failed`,
+    subject: `Action needed: AI CostPilot ${planName} payment failed`,
     html: `<div style="font-family:sans-serif;max-width:560px;margin:0 auto;color:#141413;">
       <h2>Payment could not be verified</h2>
       <p>Your recent payment for the <strong>${escapeHtml(planName)}</strong> plan failed. Please update your payment method in Billing to avoid losing access to paid features.</p>

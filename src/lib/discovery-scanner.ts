@@ -172,7 +172,7 @@ async function fetchBoundedText(url: string): Promise<{ ok: boolean; text: strin
       redirect: "manual",
       signal: controller.signal,
       headers: {
-        "User-Agent": "AivantaFootprintScanner/1.0 (+https://aivanta.ai/security)",
+        "User-Agent": "AICostPilotFootprintScanner/1.0",
         Accept: "text/html,application/javascript,text/javascript;q=0.9,*/*;q=0.1",
       },
     });
@@ -356,7 +356,7 @@ export async function runWebsiteDiscoveryScan(rawUrl: string): Promise<
       ],
       recommendedNextSteps: [
         "Import an OpenAI, Anthropic, or generic billing CSV in Dashboard → CSV Imports for exact cost tracking.",
-        "Model your primary production workloads in the free Aivanta Cost Optimizer to quantify non-double-counted savings.",
+        "Model your primary production workloads in the free AI CostPilot Optimizer to quantify non-double-counted savings.",
         "Connect authorized read-only billing email OAuth (when configured) to surface shadow AI subscriptions.",
       ],
       limitationsNotice:
@@ -410,6 +410,6 @@ export function getSampleFootprintReport(): FootprintReport {
       "Upload a billing CSV to replace estimates with verified actual spend.",
     ],
     limitationsNotice:
-      "This is a clearly labelled sample demo report illustrating Aivanta's output structure.",
+      "This is a clearly labelled sample demo report illustrating AI CostPilot's output structure.",
   };
 }

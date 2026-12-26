@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = {
   title: "Contact & Support",
-  description: "Reach the Aivanta team for onboarding, agency white-label reports, or security disclosures.",
+  description: "Reach the AI CostPilot team for onboarding, agency white-label reports, or security disclosures.",
 };
 
 export default function ContactPage() {
@@ -16,8 +16,8 @@ export default function ContactPage() {
         Questions about Agency white-label reports, custom CSV importers, or security disclosures? Replace the placeholder support address below with your active domain inbox before launch.
       </p>
       <div className="rounded-lg border border-border bg-card p-5 text-sm space-y-2">
-        <div><strong>Support email:</strong> <code>support@your-aivanta-domain.com</code></div>
-        <div><strong>Security reports:</strong> <code>security@your-aivanta-domain.com</code></div>
+        <div><strong>Support email:</strong> <code>support@your-ai-costpilot-domain.com</code></div>
+        <div><strong>Security reports:</strong> <code>security@your-ai-costpilot-domain.com</code></div>
       </div>
       <Button asChild variant="accent">
         <Link href="/calculator">Try the free calculator</Link>

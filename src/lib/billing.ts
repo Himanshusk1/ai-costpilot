@@ -139,7 +139,7 @@ export async function createCheckoutSession(params: {
     "line_items[0][price_data][currency]": "usd",
     "line_items[0][price_data][unit_amount]": String(plan.monthlyPriceUsd * 100),
     "line_items[0][price_data][recurring][interval]": "month",
-    "line_items[0][price_data][product_data][name]": `Meterline ${plan.name} Plan`,
+    "line_items[0][price_data][product_data][name]": `AI CostPilot ${plan.name} Plan`,
   });
 
   const res = await fetch("https://api.stripe.com/v1/checkout/sessions", {

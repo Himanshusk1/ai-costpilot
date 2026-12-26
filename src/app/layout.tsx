@@ -17,21 +17,21 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Aivanta — AI Cost Intelligence. Smarter AI Spending.",
-    template: "%s | Aivanta",
+    default: "AI CostPilot — AI API Cost Optimization Platform",
+    template: "%s | AI CostPilot",
   },
   description:
-    "Discover your AI footprint, understand what every AI service costs, and optimize LLM spending across OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and open-weight hosts.",
+    "AI CostPilot helps teams discover AI usage, understand API spending, and optimize LLM costs across OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and open-weight hosts.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"),
   openGraph: {
-    title: "Aivanta — AI Cost Intelligence Platform",
+    title: "AI CostPilot — AI API Cost Optimization Platform",
     description:
       "Know every AI service your business uses. Understand what it costs. Discover where to save.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aivanta — AI Cost Intelligence Platform",
+    title: "AI CostPilot — AI API Cost Optimization Platform",
     description:
       "Know every AI service your business uses. Understand what it costs. Discover where to save.",
   },

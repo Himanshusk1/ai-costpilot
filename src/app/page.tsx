@@ -48,7 +48,7 @@ const PIPELINE_STEPS = [
 
 const FAQS = [
   {
-    q: "Does Meterline use an LLM to calculate my costs?",
+    q: "Does AI CostPilot use an LLM to calculate my costs?",
     a: "No. Every dollar figure comes from a deterministic decimal.js engine reading verified official provider list prices. OpenAI is only used optionally on the plain-English intake page to parse text into editable workload fields.",
   },
   {
@@ -91,7 +91,7 @@ export default function LandingPage() {
             <div className="lg:col-span-6 lg:pt-4">
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#1e5eff]/25 bg-[#1e5eff]/5 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.06em] text-[#1e5eff] dark:text-[#60a5fa]">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#10b981]" />
-                Aivanta · AI Cost Intelligence Platform
+                AI CostPilot · AI API Cost Optimization Platform
               </div>
 
               <h1 className="text-[2.35rem] font-semibold leading-[1.08] tracking-[-0.035em] text-foreground sm:text-[3.1rem]">
@@ -169,7 +169,7 @@ export default function LandingPage() {
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               Naive calculators multiply discounts together and promise impossible 95% cuts.
-              Meterline runs each optimization lever strictly against the remaining spend.
+              AI CostPilot runs each optimization lever strictly against the remaining spend.
             </p>
           </div>
 
@@ -270,7 +270,7 @@ export default function LandingPage() {
               We tell you when your stack is already lean.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              If your projected savings fall below $50/month, Meterline skips the sales pitch
+              If your projected savings fall below $50/month, AI CostPilot skips the sales pitch
               and points you to price-drop notifications instead. And if a model is missing
               pricing data, we flag it rather than guessing.
             </p>
@@ -301,7 +301,7 @@ export default function LandingPage() {
                 </div>
                 <div className="flex items-center justify-between px-5 py-3.5">
                   <span className="font-medium text-foreground">
-                    Meterline sequential engine
+                    AI CostPilot sequential engine
                   </span>
                   <span className="font-mono font-semibold tabular-nums text-[#0d6e4e] dark:text-[#22a378]">
                     Scoped to remaining spend

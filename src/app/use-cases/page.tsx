@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata: Metadata = {
   title: "Use Cases",
-  description: "How AI agencies, SaaS startups, software consultancies, and freelance AI developers use Aivanta.",
+  description: "How AI agencies, SaaS startups, software consultancies, and freelance AI developers use AI CostPilot.",
 };
 
 const CASES = [
@@ -19,7 +19,7 @@ export default function UseCasesPage() {
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 space-y-10">
       <div className="max-w-2xl">
         <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#1e5eff] dark:text-[#60a5fa]">Use Cases</span>
-        <h1 className="mt-2 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">Who uses Aivanta.</h1>
+        <h1 className="mt-2 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">Who uses AI CostPilot.</h1>
       </div>
       <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
         {CASES.map((c) => (

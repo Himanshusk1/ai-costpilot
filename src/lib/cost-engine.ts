@@ -523,7 +523,7 @@ export function optimizeWorkload(
     applied: committedApplied,
     explanation: committedExplanation,
     assumptions: [
-      `Assumes a flat 20% reserved/committed discount negotiated directly with the provider or via Meterline.`,
+      `Assumes a flat 20% reserved/committed discount negotiated directly with the provider or via AI CostPilot.`,
       `Never stacks on top of Batch API discounted spend.`,
     ],
   });

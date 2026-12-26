@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Meterline LLM Cost Optimizer handles workload data, emails, and public reports.",
+  description: "How AI CostPilot handles workload data, emails, and public reports.",
 };
 
 export default function PrivacyPage() {

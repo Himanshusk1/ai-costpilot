@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Security & Privacy",
-  description: "SSRF protections, OAuth token encryption, database row-level security, and webhook verification in Aivanta.",
+  description: "SSRF protections, OAuth token encryption, database row-level security, and webhook verification in AI CostPilot.",
 };
 
 export default function SecurityPage() {

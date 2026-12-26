@@ -108,11 +108,11 @@ export default function ResultsPage() {
                 </span>
               </div>
               <h2 className="text-lg font-semibold text-foreground">
-                Capture an additional layer of savings with Meterline
+                Capture an additional layer of savings with AI CostPilot
               </h2>
               <p className="max-w-2xl text-sm text-muted-foreground">
                 At {formatCurrency(result.monthlySavings)}/mo in estimated savings (
-                {formatCurrency(result.annualSavings)}/yr), Meterline helps engineering teams
+                {formatCurrency(result.annualSavings)}/yr), AI CostPilot helps engineering teams
                 automate prompt caching, smart routing policies, and committed-capacity
                 discounts across providers without rewriting application code.
               </p>

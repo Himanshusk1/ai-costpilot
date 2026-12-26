@@ -1,8 +1,8 @@
-# AI CostPilot (Aivanta / Meterline) — LLM Cost Optimizer
+# AI CostPilot — AI API Cost Optimization Platform
 
 [![CI](https://github.com/Himanshusk1/ai-costpilot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Himanshusk1/ai-costpilot/actions/workflows/ci.yml)
 
-**AI CostPilot** is the GitHub repository for our complete AI API cost intelligence and optimization SaaS (originally built as **Meterline — LLM Cost Optimizer** in Phase 1, upgraded to a monetizable SaaS in Phase 2, and rebranded to **Aivanta** in Phase 3).
+**AI CostPilot** is an AI API cost optimization platform that helps developers, startups, agencies, and engineering teams discover their AI usage, understand API spending, identify non-double-counted savings, and share PII-free cost reports. *(Historical assignment documentation also references the initial project codename Meterline.)*
 
 A production-quality SaaS web application that helps developers, startups, and engineering teams model their LLM API spend, discover cheaper suitable models, calculate non-double-counted savings, and share PII-free optimization reports.
 

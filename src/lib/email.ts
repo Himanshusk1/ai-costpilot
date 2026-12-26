@@ -19,7 +19,7 @@ export async function sendSavedReportEmail(
     return { sent: false, reason: "RESEND_API_KEY not configured" };
   }
 
-  const from = process.env.RESEND_FROM_EMAIL || "Meterline <reports@meterline.example>";
+  const from = process.env.RESEND_FROM_EMAIL || "AI CostPilot <reports@aicostpilot.example>";
   const resend = new Resend(apiKey);
 
   try {
@@ -29,7 +29,7 @@ export async function sendSavedReportEmail(
       subject: `Your LLM Cost Report: Save ${formatCurrency(params.monthlySavings)}/mo (${formatPercent(params.savingsPct)})`,
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 560px; margin: 0 auto; color: #0f172a; line-height: 1.5;">
-          <h2 style="margin-bottom: 8px;">Your Meterline Cost Optimization Report</h2>
+          <h2 style="margin-bottom: 8px;">Your AI CostPilot Optimization Report</h2>
           <p style="color: #475569; margin-top: 0;">${escapeHtml(params.reportTitle)}</p>
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin: 20px 0;">
             <p style="margin: 4px 0;"><strong>Current monthly spend:</strong> ${formatCurrency(params.currentMonthlySpend)}</p>
@@ -57,13 +57,13 @@ export async function sendSavedReportEmail(
 export async function sendPriceAlertConfirmationEmail(to: string): Promise<{ sent: boolean }> {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) return { sent: false };
-  const from = process.env.RESEND_FROM_EMAIL || "Meterline <alerts@meterline.example>";
+  const from = process.env.RESEND_FROM_EMAIL || "AI CostPilot <alerts@aicostpilot.example>";
   const resend = new Resend(apiKey);
   try {
     await resend.emails.send({
       from,
       to: [to],
-      subject: "Subscribed to Meterline LLM price-drop alerts",
+      subject: "Subscribed to AI CostPilot LLM price-drop alerts",
       html: `
         <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 560px; margin: 0 auto; color: #0f172a;">
           <h2>You're on the price-drop alert list</h2>

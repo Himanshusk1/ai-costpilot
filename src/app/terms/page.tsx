@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "Terms governing use of the Meterline LLM Cost Optimizer web application.",
+  description: "Terms governing use of the AI CostPilot web application.",
 };
 
 export default function TermsPage() {
@@ -14,7 +14,7 @@ export default function TermsPage() {
       <section className="space-y-2 text-sm text-muted-foreground leading-relaxed">
         <h2 className="text-lg font-semibold text-foreground">1. Informational estimates only</h2>
         <p>
-          Meterline LLM Cost Optimizer provides deterministic cost estimates derived from
+          AI CostPilot provides deterministic cost estimates derived from
           publicly documented provider list prices. Actual bills vary based on token counts,
           cache hit rates, reasoning tokens, regional surcharges, taxes, and negotiated
           enterprise agreements.
@@ -42,8 +42,7 @@ export default function TermsPage() {
       <section className="space-y-2 text-sm text-muted-foreground leading-relaxed">
         <h2 className="text-lg font-semibold text-foreground">4. Assignment disclaimer</h2>
         <p>
-          Meterline is a fictional company name created for a Web Development Intern hiring
-          assignment.
+          AI CostPilot (formerly referred to as Meterline in early assignment documentation) is an educational and portfolio project built as an AI API cost optimization platform.
         </p>
       </section>
     </div>

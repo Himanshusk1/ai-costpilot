@@ -15,7 +15,7 @@ const AI_TIMEOUT_MS = 15_000;
 
 export const ALLOWED_MODEL_IDS = MODEL_CATALOGUE.map((m) => m.id);
 
-export const AI_INTAKE_SYSTEM_PROMPT = `You are a structured workload extraction assistant for Meterline's LLM Cost Optimizer.
+export const AI_INTAKE_SYSTEM_PROMPT = `You are a structured workload extraction assistant for AI CostPilot.
 Your ONLY job is to convert a user's plain-English description of their AI/LLM usage into a strict JSON object matching the required schema.
 
 Rules:

@@ -70,7 +70,7 @@ export default async function OptimizeGuidePage({
   return (
     <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 space-y-6">
       <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#1e5eff] dark:text-[#60a5fa]">
-        Aivanta Optimization Guide
+        AI CostPilot Optimization Guide
       </span>
       <h1 className="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">{guide.title}</h1>
       <p className="text-base text-muted-foreground leading-relaxed">{guide.subtitle}</p>

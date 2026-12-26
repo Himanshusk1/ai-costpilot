@@ -45,6 +45,6 @@ export function getSampleFootprintReport(): FootprintReport {
       "Upload a billing CSV to replace estimates with verified actual spend.",
     ],
     limitationsNotice:
-      "This is a clearly labelled sample demo report illustrating Aivanta's output structure.",
+      "This is a clearly labelled sample demo report illustrating AI CostPilot's output structure.",
   };
 }

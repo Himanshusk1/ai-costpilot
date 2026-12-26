@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Documentation",
-  description: "Overview of Aivanta's deterministic cost engine, website scanner, CSV import formats, and billing webhooks.",
+  description: "Overview of AI CostPilot's deterministic cost engine, website scanner, CSV import formats, and billing webhooks.",
 };
 
 export default function DocsPage() {
@@ -11,7 +11,7 @@ export default function DocsPage() {
     <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 space-y-8">
       <div>
         <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#1e5eff] dark:text-[#60a5fa]">Documentation</span>
-        <h1 className="mt-2 text-3xl font-semibold tracking-[-0.03em]">How Aivanta works</h1>
+        <h1 className="mt-2 text-3xl font-semibold tracking-[-0.03em]">How AI CostPilot works</h1>
       </div>
 
       <section className="space-y-2 text-sm text-muted-foreground leading-relaxed">

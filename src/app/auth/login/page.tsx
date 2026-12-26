@@ -71,7 +71,7 @@ export default function LoginPage() {
           <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted-foreground">
             Account Access
           </span>
-          <CardTitle className="text-2xl">Sign in to Aivanta</CardTitle>
+          <CardTitle className="text-2xl">Sign in to AI CostPilot</CardTitle>
           <CardDescription>
             Access your saved reports, CSV usage dashboard, and budget alerts.
           </CardDescription>

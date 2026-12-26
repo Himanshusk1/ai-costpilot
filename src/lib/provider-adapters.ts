@@ -36,7 +36,7 @@ export const PROVIDER_ADAPTER_REGISTRY: ProviderAdapterInfo[] = [
     csvImportSupported: true,
     status: "csv_recommended",
     setupNote:
-      "Export GCP Cloud Billing CSV for Gemini API / Vertex AI and import directly into Aivanta with zero API keys.",
+      "Export GCP Cloud Billing CSV for Gemini API / Vertex AI and import directly into AI CostPilot with zero API keys.",
     docsUrl: "https://ai.google.dev/gemini-api/docs/billing",
   },
   {
@@ -46,7 +46,7 @@ export const PROVIDER_ADAPTER_REGISTRY: ProviderAdapterInfo[] = [
     csvImportSupported: true,
     status: "csv_recommended",
     setupNote:
-      "Import Azure Cost Management CSV exports mapped to your Aivanta workspace.",
+      "Import Azure Cost Management CSV exports mapped to your AI CostPilot workspace.",
     docsUrl: "https://learn.microsoft.com/en-us/azure/cost-management-billing/",
   },
 ];

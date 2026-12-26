@@ -54,7 +54,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-2 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Aivanta. AI Cost Intelligence Platform.</p>
+          <p>© {new Date().getFullYear()} AI CostPilot. AI API Cost Optimization Platform.</p>
           <p>Zero login for calculator · SSRF-protected discovery · PII-free share links</p>
         </div>
       </div>

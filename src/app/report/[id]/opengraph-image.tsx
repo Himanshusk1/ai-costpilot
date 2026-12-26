@@ -53,10 +53,10 @@ export default async function OpenGraphImage({
               fontSize: "24px",
             }}
           >
-            A
+            CP
           </div>
           <div style={{ fontSize: "28px", fontWeight: 700, letterSpacing: "-0.02em" }}>
-            Aivanta · AI Cost Intelligence
+            AI CostPilot · AI API Cost Optimization
           </div>
         </div>
 
