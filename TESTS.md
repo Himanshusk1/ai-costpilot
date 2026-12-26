@@ -50,3 +50,18 @@ npm run test:watch    # interactive watch mode
 | CSV validation errors | Rejects missing cost column and invalid date strings cleanly. |
 | Razorpay webhook HMAC | Accepts valid HMAC-SHA256 signature and rejects invalid/missing signatures. |
 | Stripe webhook HMAC | Accepts valid `t=...,v1=...` signature and rejects tampered bodies. |
+
+
+## Phase 3 Discovery & Security Verification (`tests/discovery-security.test.ts` — 5 additional tests, 27 total)
+
+| Test | What it verifies |
+| :--- | :--- |
+| SSRF IP blocking | Blocks localhost, loopback (`127.0.0.1`), RFC1918 private ranges, IPv6 loopback (`::1`), IPv6-mapped IPv4 (`::ffff:127.0.0.1`), and cloud metadata (`169.254.169.254`). |
+| SSRF URL scheme & host blocking | Rejects `file://`, `localhost`, `metadata.google.internal`, and URLs containing embedded credentials while allowing `https://example.com`. |
+| Website discovery signal analyzer | Distinguishes `confirmed_public_signal` (high confidence) from `possible_integration` (medium confidence). |
+| OAuth token encryption | AES-256-GCM round-trip encryption/decryption and tamper rejection. |
+| AI Health Score | Transparent deterministic calculation strictly from observable factors. |
+
+## Latest CI Verification
+
+- **All 5 test files, 27/27 tests passed** in GitHub Actions CI (`ubuntu-latest`, Node.js 22 LTS).
