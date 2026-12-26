@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#060D24"/>
+  <path d="M16 6L25.5 24H21L16 14L11 24H6.5L16 6Z" fill="url(#aivanta_grad)"/>
+  <circle cx="16" cy="22.5" r="2.2" fill="#10B981"/>
+  <defs>
+    <linearGradient id="aivanta_grad" x1="6.5" y1="6" x2="25.5" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#1E5EFF"/>
+    </linearGradient>
+  </defs>
+</svg>
